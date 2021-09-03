@@ -1,6 +1,11 @@
 # Project 1 Idea
 ## Wardriving
 Wardriving is the idea of of driving around in a car (or using any form of transportation for that matter) to identify weaknesses in nearby Wi-Fi networks. Depending on the motives of the individuals behind this process, these weaknesses can be exploited for malicious reasons or they can simply be documented in order to evaluate the security strength of a network.
-****I think creating a project around wardriving will be useful to see how weak security is in the locations I map. I also want to translate this information into project documentation that would not only be interesting to anyone who checks out my project but also benefit me to learn****
+I think creating a project around wardriving will be useful to see how weak security is in the locations I map. I also want to translate this information into project documentation that would not only be interesting to anyone who checks out my project but also benefit me to learn. This topic is important because it is a tactic for stealing information that the general public seems to be unaware of. Everyone should be educated on what wardriving is and how to defend against it in. Personally, I have always been interested in ethical hacking and perhaps pursuing a career that involves this so this topic would be good for me.
+I am going to need to meet with my professors to brainstorm how I can use wardriving to create a full and rigorous capstone project for myself. 
 
 # Project 2 Idea
+## Web Application Pen Testing
+Penetration Testing is the authorized cyberattack of a certain system (or in this case, an application). The purpose of this is to infiltrate the system and reveal all the weaknesses and vulnerabilities. After this, creating an assessment or evaluation in order to fix these weaknesses and make the system stronger. 
+I would like to try pen testing on a web application. This topic matters because penetration testing is one of the best ways to determine how secure a system or application is and is being utilized more and more as of lately. As I mentioned before, I have an interest in ethical hacking and penetration testing so this project would be something that would peak my interest. 
+I will have to meet with my professors in the brainstorming session in order to decide how I could turn this topic into a fully-fleshed out project that will meet all the requirements of capstone. 
