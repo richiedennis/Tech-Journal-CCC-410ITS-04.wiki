@@ -1,6 +1,6 @@
 | | Citation |
 | -- | -- |
-| [1](references#1) | [Neumann, J. C. (2015). The book of GNS3: Build virtual network labs using Cisco, Juniper, and more. No Starch Press](https://ez01.skillport.com/skillportfe/assetSummaryPage.action?assetid=RW$4723:_ss_book:99320#summary/BOOKS/RW$4723:_ss_book:99320). 
+| [1](references#1) | [Hurley, C. (2004). WarDriving [electronic resource] : drive, detect, defend: a guide to wireless security](https://eds-a-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=1&sid=18efe088-b40d-49f8-8e63-01194b19e36a%40sdc-v-sessmgr03&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=cclc.b1547821&db=cat08107a). 
 |  | This is a helpful and comprehensive book on the general use of GNS3 |
 | [2](references#2) | [Welsh, C. (2013). GNS3 Network simulation guide. Packt Publishing](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=1441778).
 | |  This text has numerous case studies on building simulated networks |
