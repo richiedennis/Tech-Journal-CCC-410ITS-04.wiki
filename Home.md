@@ -3,3 +3,4 @@
 * [[Potential Topic Ideas]]
 ## Week 2: Topic Selection
 * [[Mindmup]]
+* [[College Research Resources]]
