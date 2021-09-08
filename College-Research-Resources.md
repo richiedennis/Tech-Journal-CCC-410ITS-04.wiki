@@ -7,15 +7,15 @@
 | [3](references#3) | [Saad, A. (2016). WarBox: Portable wardriving over Raspberry PI](https://eds-a-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=3&sid=18efe088-b40d-49f8-8e63-01194b19e36a%40sdc-v-sessmgr03&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#db=edseee&AN=edseee.7890806)
 | | Information regarding how to build a wardriving tool with a Raspberry Pi environment |
 | [4](references#4) | [Tsui, A. W. (2010). Accuracy Performance Analysis between War Driving and War Walking in Metropolitan Wi-Fi Localization](https://ieeexplore.ieee.org/abstract/document/5499474)
-| | note |
+| | Analysis of walking and driving maps in Wi-Fi-based localization |
 | [5](references#5) | [Priya, C. S. (2013). The Impact of War Driving On Wireless Networks](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.360.5589&rep=rep1&type=pdf). 
-|  | note |
-| [6](references#6) | [Gupta, S. (2016). Vulnerable network analysis using war driving and security intelligence](https://ieeexplore.ieee.org/abstract/document/7830165).
-| |  note |
+|  | Article detailing War Drivings'effects on wireless networks |
+| [6](references#6) | [Gupta, S. (2016). Vulnerable network analysis using wardriving and security intelligence](https://ieeexplore.ieee.org/abstract/document/7830165).
+| |  Paper that details how war drivers obtain info and how they analyze vulnerable networks |
 | [7](references#7) | [Sathu, H. (2006). WarDriving Dilemmas](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.682.1824&rep=rep1&type=pdf)
-| | note |
+| | Discusses the ethical problems with wardriving and seeks to establish an ethical middle ground |
 | [8](references#8) | [Blackwell, G. (2005) ](https://www.wi-fiplanet.com/using-wi-fi-cellular-in-p2p-positioning/)
-| |  note |
+| |  Article going over how wifi and cellular data allows for peer-to-peer geopositioning |
 | [9](references#9) | [Ramasastry, A. (2004). Will Wi-Fi Make Your Private Network Public - Wardriving, Criminal and Civil Liability, and the Security Risk of Wireless Networks](https://eds-a-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=5&sid=18efe088-b40d-49f8-8e63-01194b19e36a%40sdc-v-sessmgr03&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=edshol.hein.journals.washjolta1.13&db=edshol). 
 |  | Going over the risks over unsecured wireless networks |
 | [10](references#10) | [Ryan, P. (2004). War, Peace, or Stalemate: Wargames, Wardialing, Wardriving, and the Emerging Market for Hacker Ethics](https://eds-a-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=6&sid=18efe088-b40d-49f8-8e63-01194b19e36a%40sdc-v-sessmgr03&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=edshol.hein.journals.vjolt9.11&db=edshol).
