@@ -14,9 +14,9 @@
 | |  note |
 | [7](references#7) | [Sathu, H. (2006). WarDriving Dilemmas] (http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.682.1824&rep=rep1&type=pdf)
 | | note |
-| [8](references#8) | 
+| [8](references#8) | [Blackwell, G. (2005) ] (https://www.wi-fiplanet.com/using-wi-fi-cellular-in-p2p-positioning/)
 | |  note |
-| [9](references#9) | [Neumann, J. C. (2015). The book of GNS3: Build virtual network labs using Cisco, Juniper, and more. No Starch Press](https://ez01.skillport.com/skillportfe/assetSummaryPage.action?assetid=RW$4723:_ss_book:99320#summary/BOOKS/RW$4723:_ss_book:99320). 
+| [9](references#9) | [Ramasastry, A. (2004). Will Wi-Fi Make Your Private Network Public - Wardriving, Criminal and Civil Liability, and the Security Risk of Wireless Networks](https://eds-a-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=5&sid=18efe088-b40d-49f8-8e63-01194b19e36a%40sdc-v-sessmgr03&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=edshol.hein.journals.washjolta1.13&db=edshol). 
 |  | note |
-| [10](references#10) | [Welsh, C. (2013). GNS3 Network simulation guide. Packt Publishing](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=1441778).
+| [10](references#10) | [Ryan, P. (2004). War, Peace, or Stalemate: Wargames, Wardialing, Wardriving, and the Emerging Market for Hacker Ethics](https://eds-a-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=6&sid=18efe088-b40d-49f8-8e63-01194b19e36a%40sdc-v-sessmgr03&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=edshol.hein.journals.vjolt9.11&db=edshol).
 | |  note |
