@@ -1,6 +1,8 @@
 # Welcome to the Tech-Journal-CCC-410ITS-04 wiki!
 ## Week 1: Topic Selection
 * [[Potential Topic Ideas]]
-## Week 2: Topic Selection
+## Week 2
 * [[Mindmup]]
 * [[College Research Resources]]
+## Week 3
+* [[Design Project 1 Objectives]]
