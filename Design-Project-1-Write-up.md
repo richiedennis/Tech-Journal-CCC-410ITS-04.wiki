@@ -1,2 +1,10 @@
 ## References
-I was able to compile a list of resources and references 
+I was able to compile a list of resources and references with help from the Week 2 assignment, College Research Resources. I made sure to get sources from Champlain's Article Database, Google Scholar, Champlain's Book Search, O'Reilly, and Wikipedia references. Because I used so many websites I was easily able to compile a list of 10, reliable, useful resources.
+## Evaluating Resources
+This went hand in hand with my previous task. I made sure when going about picking resources I dug into them a bit to make sure that they were reputable. I looked at the author to make sure they were someone who could be trusted on the subject. I also make sure that the sources had enough material within them that I could use them for a research project for my design project 1.
+## Learning about software for wardriving
+I learned that there is a number of different software that could be used for wardriving depending on the operating system I choose to use. Netstumbler would be for windows, Kismac for mac, and Kismet for Linux. If I decide to run my operation on a raspberry pi, I would be using Kismet. There is also a software called Wigle which I would use for a GPS receiver for my capstone. 
+## Wardriving tactics/methods
+In order to begin my wardriving journey, I will need to decide on a form of movement (i.e. driving, biking, walking). Having the antenna with me will be useful for picking up information especially if I use the GPS receiver. I will use Wigle to create a map with coordinates I get from the GPS. I will then use the software I choose (either Netstumbler or Kismet) to pick up all the surrounding wireless access signals. 
+## Visual Presentation
+I used all of the assignments we completed and the information I obtained to create a PowerPoint for the demonstration portion of design project 1. This presentation's purpose was to go through all of the requirements asked for in the Github and project board aspects of design project 1 in a quick, viewable format. 
