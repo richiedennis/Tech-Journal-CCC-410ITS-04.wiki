@@ -7,5 +7,5 @@
 ## Week 3
 * [[Design Project 1 Objectives]]
 * [[Design Project 1 Meeting]]
-# Week 5
+# Week 6
 * [[Design Project 1]]
