@@ -1,5 +1,6 @@
 # Statement/Objectives
 * [[Design Project 1 Objectives]]
+* [[Mindmup]]
 # References
 * [[College Research Resources]]
 # Project Board
