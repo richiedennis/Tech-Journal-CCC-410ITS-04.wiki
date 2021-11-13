@@ -9,5 +9,5 @@
 * [[Design Project 1 Meeting]]
 # Week 6
 * [[Design Project 1]]
-# Week 7
+# Week 11
 * [[ Design Project 2]]
