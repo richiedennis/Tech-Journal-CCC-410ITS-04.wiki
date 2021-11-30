@@ -9,10 +9,13 @@ Wardriving has been an intrusion technique for a long time. Originally, the idea
 
 ## History of Netstumbler & Kismet
 
+Netstubmler was created in 2001 by Marius Milner. Milner was a software engineer who created a free program that allowed for the detection of wireless LANs which is extremely useful for wardriving techniques. https://www.networkcomputing.com/wireless-infrastructure/how-far-weve-come-netstumbler
+
 ## History of GPS
 
 ## Sources
 * [Sophos](https://home.sophos.com/en-us/security-news/2021/what-is-wardriving)
 * [Techopedia](https://www.techopedia.com/definition/31933/demon-dialer)
+* [NetworkComputing](https://www.networkcomputing.com/wireless-infrastructure/how-far-weve-come-netstumbler)
 
 ## Current State of Topic
