@@ -17,3 +17,7 @@
 * [[Background & History]]
 # Week 14
 * [[Tables of Dependencies]]
+
+# Welcome to the Tech-Journal-CCC-420ITS-04 wiki!
+## Week 2
+* [[Reflection]]
