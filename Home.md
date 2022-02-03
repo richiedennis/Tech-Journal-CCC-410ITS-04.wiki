@@ -19,7 +19,7 @@
 * [[Tables of Dependencies]]
 
 # Welcome to the Tech-Journal-CCC-420ITS-04 wiki!
-## Sprint 1
-
+# Sprint 1
 ## Week 2
+* [[Deliverable, Objectives, Tasks]]
 * [[Reflection]]
