@@ -1,5 +1,6 @@
 ## Summary
 For this week I continued my setup process. I started by finding a valid map and route I wanted to use for my data collection. I found a great official map provided by the City of Burlington of the Downtown and Waterfront Core of Burlington. This map isn't of the entire city of Burlington but represents the vast majority of the city and the community surrounding Champlain College. I believe in order to save time and refine results a bit, a route within this map will serve the best for my capstone project.
+[Picture of map here](https://www.burlingtonvt.gov/sites/default/files/u119/map_4-2-2-1_official_map_downtown_waterfront_85x11_16-14.pdf)
 After talking with my Advisor, the equipment I need should be on the way so I should have everything I need within the next week or two.
 I had my sprint update meeting with my Advisor to make sure everything is going to plan.
 
