@@ -1,4 +1,4 @@
-## Summary of accomplishments, tasks worked on, tasks completed
+## Summary
 This week I had a sprint reporting meeting with my professor to ensure I was on top of everything. All of the equipment I need is on the way and should be here on time for my data collection in the next sprint. I have obtained the map of the area I want to drive for my data collection and mapped out the route that I will be taking. I have talked out a plan of when and how the data will be collected. And I have installed the software I will be using. Looking at everything that's been accomplished this sprint, I would say I have accomplished everything I wanted to and things are on track. 
 
 ## Issues
