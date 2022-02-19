@@ -1,8 +1,8 @@
-* Summary of accomplishments
+## Summary of accomplishments
 This week I focused on testing out Kismet for my data collection next week. I wanted to be sure I knew how to use Kismet before I started going out in the field and testing it. I was only able to learn it to a certain degree because I don't have the rest of my equipment so I cannot test the GPS capabilities. However, I still believe I got a general gist of how the software works. 
-* Issues
+## Issues
 Kismet seems a lot more complex than other wifi monitoring applications I have used thus far and because of this I think I want to meet with my advisor next week before I begin my data generation. I also will need this meeting to collect my equipment for my capstone. Other than that I don't really have any major issues.
-* Skills acquired
+## Skills acquired
 I learned a lot about the installation and configuration of Kismet and how to incorporate the GPS features into my capstone. I will be very happy that I took the time this week to watch some youtube tutorials and read through some articles when it comes time to use Kismet for real.
-* Thoughts/ideas lessons learned
+## Thoughts/ideas lessons learned
 My main takeaway is that there is a lot more to Kismet then I originally realized and once my data collection is finished I will likely have to look through some of the analysis features of the application. I anticipate a little bit of trouble with the program since I only know about the setup and how the general wifi monitoring system works but so far I am pleased with how this sprint is going. 
