@@ -32,3 +32,5 @@
 * [[Week 5 Reflection]]
 ## Week 6
 * [[Week 6 Reflection]]
+## Week 7
+* [[Week 7 Reflection]]
