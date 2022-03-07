@@ -35,3 +35,5 @@
 ## Week 7
 * [[Week 7 Reflection]]
 * [[Sprint 2 Assessment]]
+## Week 8
+* [[Sprint 3 Deliverable, Objectives, Tasks]]
