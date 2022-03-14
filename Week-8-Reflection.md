@@ -1,0 +1,8 @@
+## Summary
+This week was mainly about researching different Android based wardriving software. The ones that stood out the most to me were WigleWifi and WiFiFoFum. Both of them look like they are solid wifi scanners that can capture the data I need, with lots of metadata to accompany it, and are compatible for mapping software that I can use to finally create a map of all the signals I pickup. I hope with these two applications, I will have everything I need to craft my final project. 
+## Issues
+Since this week was mainly about research, I didn't run into too many issues. It is a bit tricky to figure out about Android applications without an Android phone but I think I was able to find the more popular/useful tools. Hopefully after spring break I will be able to start my next week with a quick test of these applications so I can ensure they are everything I was looking for and then immediately begin my data collection.
+## Skills acquired & lessons learned
+I learned a bit more about Android applications and how they work as well as how Androids phones operate since I haven't personally owned one myself. This will be beneficial when it comes time to start testing/using the applications since I will know a bit more about what I am dealing with. 
+## Thoughts/ideas
+I think it would be beneficial to run my route with both of these applications and see which ones gives me more of what I am looking for and then I can incorporate that into my capstone data. If both provide with important info, they I will use both but I would not have too many sets of data so that I have the time to make sure I can fit everything into a presentation. I want to careful not to add so much too my project that the audience gets lost. 
