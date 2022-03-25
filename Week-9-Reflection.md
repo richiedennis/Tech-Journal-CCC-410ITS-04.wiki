@@ -1,8 +1,8 @@
-* Summary
+## Summary
 This week I have fallen slightly behind with my data collection. I haven't gotten my hands on an android device yet mainly because we just got back from spring break. However, after a meeting with my advisor I have plans to get the hardware that I need and I already have done research on the software I plan to use so once I get an android device, I can immediately begin my data collection and should be able to catch up with my sprint. 
-* Issues
+## Issues
 My main issue was that I came back from a week long hiatus and didn't have the hardware I needed for data collection so I am a bit behind in my sprint. However, I have spoken with my professor and done a bit more research on the software I plan to use so I should be ready to catchup once I get everything I need.
-* Skills acquired or strengthened and lessons learned
+## Skills acquired or strengthened and lessons learned
 I learned that I plan to take a hiatus for work, I should get everything I need beforehand that way when I get back to work I can jump right in without waiting around to get together everything need and fall behind.
-* Thoughts/ideas
+## Thoughts/ideas
 My final thought is that I am excited to begin the final phase of my data collection so I can begin my final analysis and begin compiling everything into a workable document and presentation. I want to focus my capstone on being just as educational for any viewer as it was for me and I want to really interest people with what I have to say. So I'm just looking forward to getting caught back up so I can get to it!
