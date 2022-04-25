@@ -1,0 +1,11 @@
+## Summary
+This sprint my main focus was converting all of the information and documentation I had obtained over the course of this semester and convert all of this to a professionally formatted document/webpage. I wanted to create a strong source of my capstone that would demonstrate what I had accomplished during the semester. My webpage I personally believe is very well done and contains a lot of the information I have compiled from this semester and last semester and formats it into a neat, complete, website. I created sections that explain my project, that documents my methodology, my sprints, references, and a myriad of other things.
+
+## Issues encountered
+I encountered hardly any issues this semester since this one was mainly about finalizing things up. I did have to mess around with Gitbook a bit. I've had hardly any experience with it until about the last month for this class and another. So the only thing that might have added a bit more time on top of my schedule was figuring out the cite and syntaxes and simply understanding the site but since I have experience with GitHub and they are fairly similar, it didn't take too much time until I had a handle on it. 
+
+## Skills acquired or lessons learned
+I didn't necessarily acquire any skills outside of learning about Gitbook but I didn't get a better handle on how I wanted to write my capstone documentation since I ended up writing a fair amount more documentation under the methodology section on the page.  
+
+## Thoughts
+My main focus is making sure I pace myself to get what I need to get done by the end of this semester. This includes finishing up the analysis section of my Gitbook page. This is a crucial part of my capstone so I will need to ensure this gets done. I also plan on taking a good amount of info from my webpage as well as filming a data collection demo that can be used for a prestation to the rest of the CNCS capstone students and faculty. This will be a short presentation so I will mostly be focused on creating a short video of some of the apps I used as well as showing off my map and spreadsheets containing all of the information I have and the scope of what my project has encapsulated. 
